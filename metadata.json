@@ -1,0 +1,5 @@
+{
+  "name": "gTech Sticker Foundry",
+  "description": "Create custom personalized sticker sheets powered by Google Gemini AI and print them at the physical booth.",
+  "requestFramePermissions": ["camera"]
+}
